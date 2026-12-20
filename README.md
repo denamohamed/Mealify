@@ -25,6 +25,10 @@ A modern and responsive restaurant website designed to showcase restaurant servi
 2. Open the project folder.
 3. Open `index.html` in your browser.
 
+## 🌐 Live Demo
+
+[View Mealify Website](https://denamohamed.github.io/Mealify/)
+
 ## 👩‍💻 Developer
 
 **Dena Mohamed**
